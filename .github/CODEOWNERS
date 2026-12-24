@@ -1,0 +1,12 @@
+# Changes to these need the owner's approval, even when every check passes.
+# They control the checks themselves, the build, and what reaches shop PCs.
+/.github/            @lohithgpbasu
+/test/               @lohithgpbasu
+/scripts/            @lohithgpbasu
+/package.json        @lohithgpbasu
+*.csproj             @lohithgpbasu
+Directory.Build.*    @lohithgpbasu
+Directory.Packages.* @lohithgpbasu
+nuget.config         @lohithgpbasu
+NuGet.Config         @lohithgpbasu
+global.json          @lohithgpbasu

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>PrintDrop dashboard</title>
+<style>
+  body { font: 16px system-ui, sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { text-align: left; padding: .4rem; border-bottom: 1px solid #ddd; }
+  figure { display: inline-block; margin: 0 1rem 1rem 0; text-align: center; max-width: 16rem; word-break: break-all; font-size: .8rem; }
+  img { width: 14rem; }
+  button, select, input { font: inherit; }
+</style>
+</head>
+<body>
+<h1>PrintDrop</h1>
+<p><label>Printer <select id="printer"></select></label></p>
+<h2>Documents</h2>
+<table>
+  <thead><tr><th>Customer</th><th>Options</th><th>Via</th><th>Status</th><th></th></tr></thead>
+  <tbody id="jobs"></tbody>
+</table>
+<h2>QR codes for customers</h2>
+<div id="codes"></div>
+<h2>Online uploads (optional)</h2>
+<p><input id="relay" type="url" size="34" placeholder="https://your-relay.example"> <button id="connect">Connect</button> <button id="disconnect">Disconnect</button></p>
+<p id="message" role="status"></p>
+<script src="dashboard.js"></script>
+</body>
+</html>

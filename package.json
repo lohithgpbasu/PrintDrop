@@ -1,0 +1,14 @@
+{
+  "name": "printdrop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "dotnet build shop -c Release",
+    "test": "node --test test/e2e.mjs",
+    "relay": "node relay/server.mjs",
+    "publish": "dotnet publish shop -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o dist"
+  }
+}

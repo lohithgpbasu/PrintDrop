@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows10.0.19041.0</TargetFramework>
+    <AssemblyName>PrintDrop</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <EnableCompressionInSingleFile Condition="'$(PublishSingleFile)' == 'true'">true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="QRCoder" Version="1.6.0" />
+    <PackageReference Include="System.Drawing.Common" Version="9.0.0" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="9.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\web\index.html" LogicalName="index.html" />
+    <EmbeddedResource Include="..\web\app.js" LogicalName="app.js" />
+    <EmbeddedResource Include="..\web\crypto.js" LogicalName="crypto.js" />
+    <EmbeddedResource Include="dashboard.html" LogicalName="dashboard.html" />
+    <EmbeddedResource Include="dashboard.js" LogicalName="dashboard.js" />
+  </ItemGroup>
+</Project>
